@@ -578,27 +578,27 @@ most common cause is that the tool is no longer pointed at Omna's local proxy.
 Check the connection before changing masking rules:
 
 1. **Confirm the tool is configured to use Omna.**
-   - For Claude Code, aider, Codex CLI, VS Code and Continue, run \`omna init\`
-     again, or enable the individual integration with \`omna enable <tool>\`
-     (for example, \`omna enable aider\`).
+   - For Claude Code, aider, Codex CLI, VS Code and Continue, run `omna init`
+     again, or enable the individual integration with `omna enable <tool>`
+     (for example, `omna enable aider`).
    - For Cursor, Cline and Windsurf, open the tool's in-app provider or network
-     settings and confirm its base URL is \`http://127.0.0.1:7788/v1\`.
+     settings and confirm its base URL is `http://127.0.0.1:7788/v1`.
    - For a custom SDK application, confirm its environment variable points to
      the local proxy:
-     \`\`\`sh
+     ```sh
      # Anthropic SDK
      export ANTHROPIC_BASE_URL=http://127.0.0.1:7788
 
      # OpenAI SDK
      export OPENAI_BASE_URL=http://127.0.0.1:7788/v1
-     \`\`\`
+     ```
 
-2. **Confirm the proxy is running.** Run \`omna status\` and check that the
+2. **Confirm the proxy is running.** Run `omna status` and check that the
    local proxy is reported as running. If it is stopped, start it with
-   \`omna start\`, then check \`omna status\` again.
+   `omna start`, then check `omna status` again.
 
 3. **Send one harmless test request, then inspect the receipt.** Run
-   \`omna log\` and look for the request you just sent. If it does not appear,
+   `omna log` and look for the request you just sent. If it does not appear,
    the tool is not sending that request through Omna yet; return to step 1 and
    check that tool's configuration. Use fake test data only—never put a real
    password, API key, email address or other personal information in a test.
