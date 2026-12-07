@@ -4,13 +4,7 @@
 
 **The privacy and proof layer for AI — for people and agents.**
 
-Omna hides secrets and personal data on your device before any AI or AI agent sees them —
-and gives you the report that proves it to auditors, regulators and clients.
-
-A small local proxy for AI agents and AI coding tools. Point Claude Code, aider, Codex CLI or any
-Anthropic/OpenAI SDK app or agent at `http://127.0.0.1:7788` and every request is masked on
-the way out, sent to the provider with **your own key or login**, and un-masked on
-the way back. The tool never notices. The model never sees the real values.
+Omna is a local privacy proxy for AI assistants, coding tools, and agents. It masks secrets and personal data on-device before requests reach an AI provider, restores permitted values in responses, and keeps local evidence receipts—without routing prompts through Omna's servers.
 
 ```
 you type:     "fix the config, SUPPORT_EMAIL=jane.doe@example.com AWS_ACCESS_KEY_ID=AKIA…"
